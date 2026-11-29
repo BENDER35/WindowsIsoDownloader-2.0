@@ -1,0 +1,47 @@
+# WindowsIsoDownloader-2.0
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentación disponible en español, inglés y bable/asturianu.
+
+## Descripción
+
+Conxuntu de scripts ya ferramientes rellacionaes con WindowsIsoDownloader-2.0.
+
+
+## Requisitos
+
+- Git y un terminal con Bash (Linux, macOS o WSL).
+- Python 3 o PowerShell según el script.
+- Permisos de ejecución: `chmod +x *.sh`.
+
+## Instalación
+
+```bash
+git clone https://github.com/BENDER35/WindowsIsoDownloader-2.0.git
+cd WindowsIsoDownloader-2.0
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Uso
+
+```bash
+# Consulta la ayuda del script principal
+chmod +x script.sh
+./script.sh --help
+```
+
+Consulta siempre `--help` para ver las opciones reales.
+
+## Espejo automático
+
+Sincronización bidireccional GitHub ↔ GitLab mediante GitHub Actions y GitLab CI. Los tokens se guardan como secretos (`GITLAB_TOKEN` en GitHub, `GH_TOKEN` en GitLab).
+
+- GitHub: `BENDER35/WindowsIsoDownloader-2.0`
+- GitLab: `BENDER_5000/WindowsIsoDownloader-2.0`
+
+Para forzar una sincronización manual, ejecuta `scripts/mirror-to-gitlab.sh` o `scripts/mirror-to-github.sh`.
+
+## Licencia
+
+Consulta el archivo `LICENSE` del repositorio.
