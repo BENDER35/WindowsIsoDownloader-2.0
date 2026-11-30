@@ -61,3 +61,9 @@ chmod +x script.sh
 - **dry-run**: simulación que nun cambia nada.
 
 Pa más contestu: Conxuntu de scripts ya ferramientes rellacionaes con WindowsIsoDownloader-2.0..
+
+## Apéndiz: Windows
+
+1. Instala WSL2 con `wsl --install` y trabaya dende la distro Ubuntu.
+2. Pa sincronizar espeyos dende PowerShell, define `GITLAB_TOKEN` o `GH_TOKEN` y executa’l `.ps1` correspondiente en `scripts/`.
+3. Comprueba’l resultáu con `git status` y `git ls-remote` en dambes plataformes.
