@@ -1,5 +1,7 @@
 # WindowsIsoDownloader-2.0
 
+![Logo](logo.svg)
+
 Project **WindowsIsoDownloader-2.0**, available for Linux, Windows, Android (APK) and Termux.
 
 - Source: https://github.com/BENDER35/WindowsIsoDownloader-2.0
